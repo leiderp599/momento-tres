@@ -1,0 +1,127 @@
+.graficos-container {
+  max-width: 1300px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.graficos-header {
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.graficos-header h2 {
+  margin: 0;
+  color: #333;
+  font-size: 1.8rem;
+  flex: 1;
+}
+
+.total-estudiantes {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.btn-refresh {
+  padding: 0.7rem 1.5rem;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-refresh:hover {
+  background: #764ba2;
+  border: 2px solid #333;
+  transform: none;
+}
+
+.error-message {
+  background: #fee;
+  color: #c33;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border-left: 4px solid #c33;
+}
+
+.cargando,
+.sin-datos {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.graficos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.grafico-card {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.grafico-card:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.grafico-card h3 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-size: 1.2rem;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 0.5rem;
+}
+
+.grafico-card.full-width {
+  grid-column: 1 / -1;
+}
+
+.grafico-card .sin-datos {
+  margin: 0;
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .graficos-container {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+
+  .graficos-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .graficos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .total-estudiantes,
+  .btn-refresh {
+    width: 100%;
+    text-align: center;
+  }
+}
